@@ -1,5 +1,2 @@
-# Ignore all CSV files in the data folder
-data/*.csv
-
-# Ignore any other large CSV files in the project root
-*.csv
+echo data/*.csv > .gitignore
+echo *.csv >> .gitignore
